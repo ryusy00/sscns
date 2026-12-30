@@ -6,26 +6,6 @@ export default function OutsourcingPage() {
 
   return (
     <>
-      <div className="sidebar" id="sidebar">
-        <ul>
-          {/* <li><a href="main-banner"></a></li> */}
-          <li>
-            <a href="#introduction"></a>
-          </li>
-          <li>
-            <a href="#business-wrap"></a>
-          </li>
-          <li>
-            <a href="#solution"></a>
-          </li>
-          <li>
-            <a href="#contact-wrap"></a>
-          </li>
-          <li>
-            <a href="#footer-wrap"></a>
-          </li>
-        </ul>
-      </div>
       <section id="outsourcing-wrap">
         <span className="os-icon">
           <img src="/images/24/os.png" alt="os-icon-bg" />

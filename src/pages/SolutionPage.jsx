@@ -26,49 +26,51 @@ export default function SolutionPage() {
           <p className="s-typing"></p>
         </div>
         <div id="s-content">
-          <img src="/images/24/sub-img/solution-computer.png" alt="computer-mockup" className="computer-mockup" />
-          <ul className="screen">
-            <li className={slideClass(0)}>
-              <img src="/images/24/sub-img/solution-yescare.jpg" alt="yes-care" />
-              <button className="read-more" onClick={() => setModal('modal-yescare')}>
-                READ MORE{' '}
-                <span>
-                  <i className="fa-solid fa-magnifying-glass"></i>
-                </span>
-              </button>
-              <p>▲ YES CARE (재가장기요양 업무관리 프로그램)</p>
-            </li>
-            <li className={slideClass(1)}>
-              <img src="/images/24/sub-img/solution-library.jpg" alt="il" />
-              <button className="read-more" onClick={() => setModal('modal-library')}>
-                READ MORE{' '}
-                <span>
-                  <i className="fa-solid fa-magnifying-glass"></i>
-                </span>
-              </button>
-              <p>▲ 도서관 통합일지 솔루션</p>
-            </li>
-            <li className={slideClass(2)}>
-              <img src="/images/24/sub-img/solution-scms.jpg" alt="scms" />
-              <button className="read-more" onClick={() => setModal('modal-scms')}>
-                READ MORE{' '}
-                <span>
-                  <i className="fa-solid fa-magnifying-glass"></i>
-                </span>
-              </button>
-              <p>▲ SCMS(웹 콘텐츠 관리 시스템)</p>
-            </li>
-            <li className={slideClass(3)}>
-              <img src="/images/24/sub-img/solution-permanent.jpg" alt="permanent" />
-              <button className="read-more" onClick={() => setModal('modal-permanent')}>
-                READ MORE{' '}
-                <span>
-                  <i className="fa-solid fa-magnifying-glass"></i>
-                </span>
-              </button>
-              <p>▲ 영구임대보증금 지원관리 시스템</p>
-            </li>
-          </ul>
+          <div className="monitor">
+            <img src="/images/24/sub-img/solution-computer.png" alt="computer-mockup" className="computer-mockup" />
+            <ul className="screen">
+              <li className={slideClass(0)}>
+                <img src="/images/24/sub-img/solution-yescare.jpg" alt="yes-care" />
+                <button className="read-more" onClick={() => setModal('modal-yescare')}>
+                  READ MORE{' '}
+                  <span>
+                    <i className="fa-solid fa-magnifying-glass"></i>
+                  </span>
+                </button>
+                <p>▲ YES CARE (재가장기요양 업무관리 프로그램)</p>
+              </li>
+              <li className={slideClass(1)}>
+                <img src="/images/24/sub-img/solution-library.jpg" alt="il" />
+                <button className="read-more" onClick={() => setModal('modal-library')}>
+                  READ MORE{' '}
+                  <span>
+                    <i className="fa-solid fa-magnifying-glass"></i>
+                  </span>
+                </button>
+                <p>▲ 도서관 통합일지 솔루션</p>
+              </li>
+              <li className={slideClass(2)}>
+                <img src="/images/24/sub-img/solution-scms.jpg" alt="scms" />
+                <button className="read-more" onClick={() => setModal('modal-scms')}>
+                  READ MORE{' '}
+                  <span>
+                    <i className="fa-solid fa-magnifying-glass"></i>
+                  </span>
+                </button>
+                <p>▲ SCMS(웹 콘텐츠 관리 시스템)</p>
+              </li>
+              <li className={slideClass(3)}>
+                <img src="/images/24/sub-img/solution-permanent.jpg" alt="permanent" />
+                <button className="read-more" onClick={() => setModal('modal-permanent')}>
+                  READ MORE{' '}
+                  <span>
+                    <i className="fa-solid fa-magnifying-glass"></i>
+                  </span>
+                </button>
+                <p>▲ 영구임대보증금 지원관리 시스템</p>
+              </li>
+            </ul>
+          </div>
           {/* <div id="prev-btn" class="nav-btn"><img src="images/24/prev-btn.png" alt="prev"></div> */}
           <div id="next-btn" className="nav-btn" onClick={next}>
             <img src="/images/24/sub-img/mouse.png" alt="next" />
